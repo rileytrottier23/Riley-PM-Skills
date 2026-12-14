@@ -1,9 +1,9 @@
 # Product-Manager-Skills — Dean Peters
 
 Twelve skills from [deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills),
-by **Dean Peters** (Productside). Vendored at upstream `476ae12` (v0.86), synced 2026-11-16.
+by **Dean Peters** (Productside). Vendored at upstream `222e27f` (v0.87), synced 2026-12-14.
 
-Upstream carries 77 skills; these twelve are the subset I pulled. Grab the rest from source if you need them.
+Upstream carries 97 skills; these twelve are the subset I pulled. Grab the rest from source if you need them.
 
 ## License
 
