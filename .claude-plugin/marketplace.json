@@ -5,13 +5,13 @@
     "url": "https://github.com/rileytrottier23"
   },
   "metadata": {
-    "description": "Riley's product-management skills: PRD and spec writing, stakeholder decks, competitive research, plus a vendored PM collection from Dean Peters.",
-    "version": "1.3.1"
+    "description": "Riley's product-management skills: PRD and spec writing, plus a vendored PM collection from Dean Peters.",
+    "version": "1.4.0"
   },
   "plugins": [
     {
       "name": "riley-pm-skills",
-      "description": "Riley's own product-management skills: PRD and spec writing, stakeholder decks, competitive research reports.",
+      "description": "Riley's own product-management skill: PRD and spec writing.",
       "source": "./",
       "strict": false,
       "skills": [

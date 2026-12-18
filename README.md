@@ -1,6 +1,6 @@
 # Riley PM Skills
 
-Product-management Claude skills: PRDs, specs, stakeholder decks, competitive research, and vendored PM
+Product-management Claude skills: PRDs, specs, and vendored PM
 collections. Versioned here rather than left in a chat history. Part of a three-repo skills library
 alongside [riley-coding-skills](https://github.com/rileytrottier23/Riley-Coding-Skills) and
 [riley-thinking-skills](https://github.com/rileytrottier23/riley-thinking-skills).
@@ -8,7 +8,7 @@ alongside [riley-coding-skills](https://github.com/rileytrottier23/Riley-Coding-
 Each skill is a folder containing a `SKILL.md`: an instruction set Claude loads when the skill's
 description matches what you are asking for. They work in Claude Projects, Claude Code, and Cowork.
 
-**This repo is also a plugin marketplace**, with 15 skills installable in one step. See [Install](#install).
+**This repo is also a plugin marketplace**, with 13 skills installable in one step. See [Install](#install).
 
 ## Layout: `mine/` vs `vendored/`
 
@@ -30,7 +30,7 @@ Two plugins, install whichever you want:
 
 | Plugin | Skills | What's in it |
 |---|---|---|
-| `riley-pm-skills` | 3 | My PM skills: PRDs and specs, stakeholder decks, competitive research |
+| `riley-pm-skills` | 1 | My PM skill: PRDs and specs |
 | `pm-skills-deanpeters` | 12 | Dean Peters' PM skills (CC BY-NC-SA 4.0) |
 
 ## My skills (`mine/`)
@@ -38,8 +38,6 @@ Two plugins, install whichever you want:
 | Skill | What it does |
 |---|---|
 | [prd-spec-writer](./mine/prd-spec-writer) | Writes PRDs, product specs, feature briefs, and technical design docs: problem framing, success metrics, requirements, open questions. Tuned for agentic AI infrastructure work. |
-| [stakeholder-deck-builder](./mine/stakeholder-deck-builder) | Builds executive and stakeholder decks: narrative arc, exec-ready framing, data-backed storytelling. Outputs slide outlines or full .pptx files. |
-| [competitive-research-report](./mine/competitive-research-report) | Produces structured competitive analysis, market research, and technology landscape reports for senior PM and exec audiences. |
 
 ## Vendored skills (`vendored/`)
 

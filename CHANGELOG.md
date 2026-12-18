@@ -2,6 +2,8 @@
 
 Newest first.
 
+- 2026-12-18 — Removed `mine/competitive-research-report` and `mine/stakeholder-deck-builder`: neither loaded once since usage logging began (2026-10-07). 13 skills total. (v1.4.0)
+
 - 2026-12-14 — Re-synced vendored Dean Peters skills 476ae12 (v0.86) → 222e27f (v0.87). Only `roadmap-planning`
   changed: Now/Next/Later horizons are now confidence levels (above 80%, about 50%, below 30%) instead of quarters,
   and the example uses outcome headlines. It points to upstream's new `now-next-later-roadmap` skill, which is not
